@@ -7,3 +7,5 @@ introduction of new algorithms, which seems necessary in view of the challenges 
 potentially available quantum computers, and the decommissioning of old, now weak 
 algorithms, thus providing the feature of hybrid forwards compatibility as described in [(https://datatracker.ietf.org/doc/draft-ietf-pquip-hybrid-signature-spectrums/)]. 
 There are several approaches to the goal of combining algorithms - - - 
+
+Dokument: https://github.com/Bundesdruckerei-GmbH/Generic-Composites/blob/main/Coding%20of%20ICAs_Final.pdf
